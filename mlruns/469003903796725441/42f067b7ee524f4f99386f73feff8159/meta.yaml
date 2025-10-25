@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/projects/mlops/practice_project/mlruns/469003903796725441/42f067b7ee524f4f99386f73feff8159/artifacts
+end_time: 1761401403505
+entry_point_name: ''
+experiment_id: '469003903796725441'
+lifecycle_stage: active
+run_id: 42f067b7ee524f4f99386f73feff8159
+run_name: Imported_Colab_Model
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761401397403
+status: 3
+tags: []
+user_id: ayush

@@ -1,0 +1,20 @@
+artifact_path: file:///D:/projects/mlops/practice_project/mlruns/469003903796725441/models/m-741bbc0fa9c94f41b7fd84928704880c/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.11.3
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.13.7
+mlflow_version: 3.5.1
+model_id: m-741bbc0fa9c94f41b7fd84928704880c
+model_size_bytes: 84626257
+model_uuid: m-741bbc0fa9c94f41b7fd84928704880c
+prompts: null
+run_id: 4f0bf5f4568543d6812fb49f68470f40
+utc_time_created: '2025-10-25 13:59:44.093822'

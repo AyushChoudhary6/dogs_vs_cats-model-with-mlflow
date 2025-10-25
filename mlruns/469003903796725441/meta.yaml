@@ -1,0 +1,6 @@
+artifact_location: file:///D:/projects/mlops/practice_project/mlruns/469003903796725441
+creation_time: 1761400782325
+experiment_id: '469003903796725441'
+last_update_time: 1761400782325
+lifecycle_stage: active
+name: dogs_vs_cats_exp
